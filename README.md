@@ -2,7 +2,7 @@
 
 | Skills        | Icons         |
 | ------------- | ------------- |
-| Languages     | [![Languages](https://skillicons.dev/icons?i=dart,js,ts,html,css,java)](https://skillicons.dev)  |
+| Languages     | [![Languages](https://skillicons.dev/icons?i=dart,js,ts,html,css,java,cpp,rust)](https://skillicons.dev)  |
 | Frameworks    | [![Languages](https://skillicons.dev/icons?i=nodejs,flutter,angular,bootstrap)](https://skillicons.dev) <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="70" height="50"/>  |
 | Databases     | [![Languages](https://skillicons.dev/icons?i=mysql,mongodb)](https://skillicons.dev)  |
 | Other Tools   | [![Languages](https://skillicons.dev/icons?i=git,docker,heroku,linux,postman,bash)](https://skillicons.dev)  |
@@ -30,6 +30,9 @@
 - C++ - Basic knowledge of Data Structure (I want to learn more about it)
 - Rust - Learning
 - Bash/ZSH
+
+### _My Portfolio_
+Do you want to know more about me? check my website: <a href="https://dylanroman.dev">dylanroman.dev</a>
 
 ### _Other Things_ ~
 - My EasyResend Package: <a href="https://pub.dev/packages/easy_resend">pub.dev</a>
